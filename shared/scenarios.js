@@ -1,5 +1,5 @@
 // Shared scenario data for the resource-scheduling benchmark:
-// Bryntum Scheduler Pro vs RevoGrid Gantt with resource view (their "Scheduler").
+// Bryntum Scheduler vs RevoGrid Gantt with resource view (their "Scheduler").
 // Each app adapts this neutral format to its own API in src/scenarios/index.js.
 //
 // Dates: project starts Monday 2026-08-03. Working week Mon-Fri.

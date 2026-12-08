@@ -1,6 +1,6 @@
-// Scenario 5 verification with Scheduler Pro's documented effort model:
+// Scenario 5 verification with the Bryntum Scheduler documented effort model:
 // FixedDuration + effortDriven. Expected on adding a second 100% resource:
-// effort stays 32h and assignment units rebalance (SP docs: "effort is kept
+// effort stays 32h and assignment units rebalance (Bryntum docs: "effort is kept
 // intact ... and assignment units is updated").
 import puppeteer from 'puppeteer-core';
 
